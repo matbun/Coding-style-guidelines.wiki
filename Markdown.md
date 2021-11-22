@@ -21,9 +21,10 @@ To render markdown press `ctrl + K, V`
 Always specify the language: python, bash...
 
 ```
-\`\`\`language
+```language
 ...
-\`\`\`
+
+```
 ```
 
 ```bash
@@ -33,9 +34,8 @@ sudo rm -rf /
 ```
 
 ```python
-answer = (
-    'Ten for that? You must be mad!' if does_not_haggle(brian)
-    else "It's worth ten if it's worth a shekel.")
+answer = ('Ten for that? You must be mad!' if does_not_haggle(brian)
+           else "It's worth ten if it's worth a shekel.")
 ```
 
 ## Footnotes
