@@ -18,7 +18,13 @@ To render markdown press `ctrl + K, V`
 * `.md` to `.pdf`: https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf
 
 ## Fenced code section
-Always specify the language.
+Always specify the language: python, bash...
+
+```
+\`\`\`language
+...
+\`\`\`
+```
 
 ```bash
 #!/bin/bash
