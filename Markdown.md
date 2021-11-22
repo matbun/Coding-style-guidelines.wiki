@@ -20,11 +20,11 @@ To render markdown press `ctrl + K, V`
 ## Fenced code section
 Always specify the language: python, bash...
 
-```
+````markdown
 ```language
 ...
-/`/`/`
 ```
+````
 
 ```bash
 #!/bin/bash
