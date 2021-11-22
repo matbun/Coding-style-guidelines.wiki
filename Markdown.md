@@ -22,7 +22,7 @@ Always specify the language: python, bash...
 
 ````markdown
 ```language
-...
+[some code]
 ```
 ````
 
