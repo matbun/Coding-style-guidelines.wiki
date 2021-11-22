@@ -43,7 +43,7 @@ answer = ('Ten for that? You must be mad!' if does_not_haggle(brian)
 
 ## Footnotes
 
-```
+````markdown
 ## A section
 
 This is some text with a footnote[^note1]. Some other text.
@@ -51,4 +51,4 @@ This is some text with a footnote[^note1]. Some other text.
 ## References
 
 [^note1]: This is the content of the footnote.
-```
+````
