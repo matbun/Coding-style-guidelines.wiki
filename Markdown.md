@@ -52,3 +52,16 @@ This is some text with a footnote[^note1]. Some other text.
 
 [^note1]: This is the content of the footnote.
 ````
+
+## Anchor links to headers
+
+````markdown
+# Main title
+
+## 1. First subtitle
+
+## 2. Second subtitle
+
+As I have previously state in [First section](#1-first-subtitle),
+it is possible to insert anchor links in Markdown.
+````
