@@ -17,6 +17,21 @@ To render markdown press `ctrl + K, V`
 * Footnotes support: https://marketplace.visualstudio.com/items?itemName=bierner.markdown-footnotes
 * `.md` to `.pdf`: https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf
 
+## Fenced code section
+Always specify the language.
+
+```bash
+#!/bin/bash
+echo "Definitely not a safe script"
+sudo rm -rf /
+```
+
+```python
+answer = (
+    'Ten for that? You must be mad!' if does_not_haggle(brian)
+    else "It's worth ten if it's worth a shekel.")
+```
+
 ## Footnotes
 
 ```
