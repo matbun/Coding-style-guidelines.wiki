@@ -26,11 +26,15 @@ Always specify the language: python, bash...
 ```
 ````
 
+Bash:
+
 ```bash
 #!/bin/bash
 echo "Definitely not a safe script"
 sudo rm -rf /
 ```
+
+Python:
 
 ```python
 answer = ('Ten for that? You must be mad!' if does_not_haggle(brian)
