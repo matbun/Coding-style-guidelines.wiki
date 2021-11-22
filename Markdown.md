@@ -43,10 +43,11 @@ answer = ('Ten for that? You must be mad!' if does_not_haggle(brian)
 
 Markdown:
 
-````markdown
-````markdown
+```markdown
+```markdown
 ...
-````
+```
+```
 
 ## Footnotes
 
