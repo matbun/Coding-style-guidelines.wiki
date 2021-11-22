@@ -43,15 +43,11 @@ answer = ('Ten for that? You must be mad!' if does_not_haggle(brian)
 
 Markdown:
 
-```markdown
-```markdown
-...
-```
-```
+
 
 ## Footnotes
 
-````markdown
+```markdown
 ## A section
 
 This is some text with a footnote[^note1]. Some other text.
@@ -59,11 +55,11 @@ This is some text with a footnote[^note1]. Some other text.
 ## References
 
 [^note1]: This is the content of the footnote.
-````
+```
 
 ## Anchor links to headers
 
-````markdown
+```markdown
 # Main title
 
 ## 1. First subtitle
@@ -72,4 +68,4 @@ This is some text with a footnote[^note1]. Some other text.
 
 As I have previously state in [First section](#1-first-subtitle),
 it is possible to insert anchor links in Markdown.
-````
+```
