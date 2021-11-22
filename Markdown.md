@@ -47,7 +47,7 @@ Markdown:
 ````markdown
 ...
 ````
-````
+
 ## Footnotes
 
 ````markdown
