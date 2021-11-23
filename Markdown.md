@@ -62,6 +62,11 @@ This is some text with a footnote[^note1]. Some other text.
 
 ## 2. Second subtitle
 
+### 2.1 A subsubtitle
+
+### 2.2 Another subsubtitle
+
 As I have previously state in [First section](#1-first-subtitle),
 it is possible to insert anchor links in Markdown.
+Also consider what I have said in the [first subsubtitle](#21-a-subsubtitle).
 ```
