@@ -78,6 +78,8 @@ For Sublime Text:
   changed for all instances as well.
 * Attributes with a leading `__` are not influenced by parent or child classes
   using `@classmethod` methods.
+* A class method can be called either as `ClassName.class_method()` or `cl_instance.class_method()`
+* A static method (`@staticmethod`) is called as `ClassName.static_method()`
  
 ## Modules
  
