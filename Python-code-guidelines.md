@@ -121,7 +121,7 @@ For Sublime Text:
  
   ```
   s = ("this is my really, really, really, really, really, "  # comments ok
-     "really long string that I'd like to shorten.")  # comment 2
+     "really long string that I'd like to shorten.")          # comment 2
   ```
  
 * Multi-line ternary (very long strings). Use parentheses as well
@@ -131,7 +131,22 @@ For Sublime Text:
     'Ten for that? You must be mad!' if does_not_haggle(brian)
     else "It's worth ten if it's worth a shekel.")
   ```
- 
+
+* Multi-line chained methods call
+
+  ```
+  tokens = ("Hi, how are you? "  # Original string
+          .strip()               # Remove leading and trailing spaces
+          .replace(',', '')      # Remove '?'
+          .replace('?', '')      # Remove ','
+          .lower()               # Lowercase
+          .split()               # Split in word tokens
+          )
+  ```
+
+
+* Multi-line list comprehensionb
+
 ## Multiprocessing v. multithreading
  
 * Due to Python GIL only one thread can run at a time. As a consequence threads
