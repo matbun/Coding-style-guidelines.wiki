@@ -145,7 +145,13 @@ For Sublime Text:
   ```
 
 
-* Multi-line list comprehensionb
+* Multi-line list comprehension
+
+  ```
+  [i for i
+   in range(10)
+   if i % 2 == 0]
+  ```
 
 ## Multiprocessing v. multithreading
  
